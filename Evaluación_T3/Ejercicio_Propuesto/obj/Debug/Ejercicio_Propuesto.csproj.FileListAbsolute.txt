@@ -1,0 +1,7 @@
+C:\Users\virgo\OneDrive\Desktop\Evaluación_3\Evaluación_T3\Ejercicio_Propuesto\bin\Debug\Ejercicio_Propuesto.exe.config
+C:\Users\virgo\OneDrive\Desktop\Evaluación_3\Evaluación_T3\Ejercicio_Propuesto\bin\Debug\Ejercicio_Propuesto.exe
+C:\Users\virgo\OneDrive\Desktop\Evaluación_3\Evaluación_T3\Ejercicio_Propuesto\bin\Debug\Ejercicio_Propuesto.pdb
+C:\Users\virgo\OneDrive\Desktop\Evaluación_3\Evaluación_T3\Ejercicio_Propuesto\obj\Debug\Ejercicio_Propuesto.csproj.AssemblyReference.cache
+C:\Users\virgo\OneDrive\Desktop\Evaluación_3\Evaluación_T3\Ejercicio_Propuesto\obj\Debug\Ejercicio_Propuesto.csproj.CoreCompileInputs.cache
+C:\Users\virgo\OneDrive\Desktop\Evaluación_3\Evaluación_T3\Ejercicio_Propuesto\obj\Debug\Ejercicio_Propuesto.exe
+C:\Users\virgo\OneDrive\Desktop\Evaluación_3\Evaluación_T3\Ejercicio_Propuesto\obj\Debug\Ejercicio_Propuesto.pdb
